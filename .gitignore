@@ -6,3 +6,6 @@ xcuserdata/
 node_modules/
 .supabase/
 web/dist/
+
+# Local Netlify folder
+.netlify
