@@ -1,0 +1,111 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* SubsidyInfoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000001 /* SubsidyInfoApp.swift */; };
+		A00000000000000000000002 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000002 /* AppConfiguration.swift */; };
+		A00000000000000000000003 /* AppSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000003 /* AppSession.swift */; };
+		A00000000000000000000004 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* Models.swift */; };
+		A00000000000000000000005 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000005 /* APIService.swift */; };
+		A00000000000000000000006 /* DemoAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000006 /* DemoAPIClient.swift */; };
+		A00000000000000000000007 /* SupabaseAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000007 /* SupabaseAPIClient.swift */; };
+		A00000000000000000000008 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000008 /* LoginView.swift */; };
+		A00000000000000000000009 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000009 /* RootTabView.swift */; };
+		A0000000000000000000000A /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000A /* HomeView.swift */; };
+		A0000000000000000000000B /* SubsidyViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000B /* SubsidyViews.swift */; };
+		A0000000000000000000000C /* ConditionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000C /* ConditionsView.swift */; };
+		A0000000000000000000000D /* NotificationHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000D /* NotificationHistoryView.swift */; };
+		A0000000000000000000000E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000E /* SettingsView.swift */; };
+		A0000000000000000000000F /* TokenStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000F /* TokenStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000000 /* SubsidyInfo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SubsidyInfo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000001 /* SubsidyInfoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubsidyInfoApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000002 /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		B00000000000000000000003 /* AppSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSession.swift; sourceTree = "<group>"; };
+		B00000000000000000000004 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		B00000000000000000000005 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		B00000000000000000000006 /* DemoAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoAPIClient.swift; sourceTree = "<group>"; };
+		B00000000000000000000007 /* SupabaseAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseAPIClient.swift; sourceTree = "<group>"; };
+		B00000000000000000000008 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B00000000000000000000009 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000B /* SubsidyViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubsidyViews.swift; sourceTree = "<group>"; };
+		B0000000000000000000000C /* ConditionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConditionsView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000D /* NotificationHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationHistoryView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B0000000000000000000000F /* TokenStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TokenStore.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C00000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D00000000000000000000000 = {isa = PBXGroup; children = (D00000000000000000000001 /* SubsidyInfo */, D00000000000000000000006 /* Products */); sourceTree = "<group>"; };
+		D00000000000000000000001 /* SubsidyInfo */ = {isa = PBXGroup; children = (D00000000000000000000002 /* App */, D00000000000000000000003 /* Models */, D00000000000000000000004 /* Services */, D00000000000000000000005 /* Views */); path = SubsidyInfo; sourceTree = "<group>"; };
+		D00000000000000000000002 /* App */ = {isa = PBXGroup; children = (B00000000000000000000001, B00000000000000000000002, B00000000000000000000003); path = App; sourceTree = "<group>"; };
+		D00000000000000000000003 /* Models */ = {isa = PBXGroup; children = (B00000000000000000000004); path = Models; sourceTree = "<group>"; };
+		D00000000000000000000004 /* Services */ = {isa = PBXGroup; children = (B00000000000000000000005, B00000000000000000000006, B00000000000000000000007, B0000000000000000000000F); path = Services; sourceTree = "<group>"; };
+		D00000000000000000000005 /* Views */ = {isa = PBXGroup; children = (B00000000000000000000008, B00000000000000000000009, B0000000000000000000000A, B0000000000000000000000B, B0000000000000000000000C, B0000000000000000000000D, B0000000000000000000000E); path = Views; sourceTree = "<group>"; };
+		D00000000000000000000006 /* Products */ = {isa = PBXGroup; children = (B00000000000000000000000); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E00000000000000000000001 /* SubsidyInfo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E00000000000000000000002 /* Build configuration list for PBXNativeTarget "SubsidyInfo" */;
+			buildPhases = (F00000000000000000000001 /* Sources */, C00000000000000000000001 /* Frameworks */, F00000000000000000000002 /* Resources */);
+			buildRules = ();
+			dependencies = ();
+			name = SubsidyInfo;
+			productName = SubsidyInfo;
+			productReference = B00000000000000000000000 /* SubsidyInfo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E00000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = {E00000000000000000000001 = {CreatedOnToolsVersion = 16.0; }; }; };
+			buildConfigurationList = E00000000000000000000003 /* Build configuration list for PBXProject "SubsidyInfo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (ja, Base);
+			mainGroup = D00000000000000000000000;
+			productRefGroup = D00000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (E00000000000000000000001 /* SubsidyInfo */);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F00000000000000000000002 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F00000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A00000000000000000000001, A00000000000000000000002, A00000000000000000000003, A00000000000000000000004, A00000000000000000000005, A00000000000000000000006, A00000000000000000000007, A00000000000000000000008, A00000000000000000000009, A0000000000000000000000A, A0000000000000000000000B, A0000000000000000000000C, A0000000000000000000000D, A0000000000000000000000E, A0000000000000000000000F); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		110000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; GCC_OPTIMIZATION_LEVEL = 0; MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		110000000000000000000002 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CLANG_WARN_DOCUMENTATION_COMMENTS = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; ENABLE_NS_ASSERTIONS = NO; GCC_C_LANGUAGE_STANDARD = gnu17; MTL_ENABLE_DEBUG_INFO = NO; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release; };
+		110000000000000000000003 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_ASSET_PATHS = ""; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "補助金情報"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business"; INFOPLIST_KEY_SUPABASE_ANON_KEY = "$(SUPABASE_ANON_KEY)"; INFOPLIST_KEY_SUPABASE_URL = "$(SUPABASE_URL)"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait; INFOPLIST_KEY_USE_DEMO_DATA = "$(USE_DEMO_DATA)"; IPHONEOS_DEPLOYMENT_TARGET = 16.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = jp.example.SubsidyInfo; PRODUCT_NAME = "$(TARGET_NAME)"; SUPABASE_ANON_KEY = ""; SUPABASE_URL = ""; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; USE_DEMO_DATA = YES; }; name = Debug; };
+		110000000000000000000004 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "補助金情報"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business"; INFOPLIST_KEY_SUPABASE_ANON_KEY = "$(SUPABASE_ANON_KEY)"; INFOPLIST_KEY_SUPABASE_URL = "$(SUPABASE_URL)"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait; INFOPLIST_KEY_USE_DEMO_DATA = "$(USE_DEMO_DATA)"; IPHONEOS_DEPLOYMENT_TARGET = 16.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = jp.example.SubsidyInfo; PRODUCT_NAME = "$(TARGET_NAME)"; SUPABASE_ANON_KEY = ""; SUPABASE_URL = ""; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1; USE_DEMO_DATA = YES; }; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E00000000000000000000002 = {isa = XCConfigurationList; buildConfigurations = (110000000000000000000003, 110000000000000000000004); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		E00000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (110000000000000000000001, 110000000000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = E00000000000000000000000 /* Project object */;
+}

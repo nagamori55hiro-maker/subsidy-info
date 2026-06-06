@@ -1,0 +1,26 @@
+name: Subsidy monitoring batch
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  crawl-and-match:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: batch
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+      BATCH_SECRET: ${{ secrets.BATCH_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Detect new subsidies
+        run: node src/crawl-subsidies.mjs
+      - name: Create matching notifications
+        run: node src/match-user-conditions.mjs

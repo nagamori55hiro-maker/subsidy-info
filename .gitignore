@@ -1,0 +1,8 @@
+.DS_Store
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.env
+node_modules/
+.supabase/
+web/dist/

@@ -1,0 +1,14 @@
+{
+  "name": "subsidy-info-batch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "crawl": "node src/crawl-subsidies.mjs",
+    "match": "node src/match-user-conditions.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
