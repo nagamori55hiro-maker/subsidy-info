@@ -627,7 +627,12 @@ document.querySelector("#install-button").addEventListener("click", async () => 
 });
 
 async function bootstrap() {
-  document.querySelector("#demo-login-note").classList.toggle("hidden", repository.mode !== "demo");
+  const demoMode = repository.mode === "demo";
+  document.querySelector("#demo-login-note").classList.toggle("hidden", !demoMode);
+  if (!demoMode) {
+    document.querySelector("#auth-email").value = "";
+    document.querySelector("#auth-password").value = "";
+  }
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("./sw.js").catch(() => {});
   }

@@ -14,9 +14,11 @@
 
 ## すぐに試す
 
+正式Web版: https://subsidy-info.netlify.app
+
 ### Windows
 
-完成版Webアプリは `web` フォルダにあります。
+ローカル確認用Webアプリは `web` フォルダにあります。
 
 ```bash
 cd web
@@ -25,7 +27,7 @@ node serve.mjs
 
 `http://127.0.0.1:4174` をEdgeまたはChromeで開きます。
 
-初期設定はデモモードです。`demo@example.com` / `password` で利用できます。
+環境変数を設定せずに起動した場合はデモモードになり、`demo@example.com` / `password` で利用できます。本番URLはSupabaseへ接続済みです。
 
 ### iOS
 
@@ -40,6 +42,8 @@ node serve.mjs
 
 ## Web完成版
 
+- 本番URL: https://subsidy-info.netlify.app
+- GitHub: https://github.com/nagamori55hiro-maker/subsidy-info
 - PC向けサイドバーレイアウト
 - スマートフォン向け下部タブ
 - メール認証、新規登録、継続ログイン
@@ -83,7 +87,7 @@ supabase functions deploy api --no-verify-jwt
 
 ## バッチ
 
-Node.js 20以降が必要です。
+Node.js 24以降が必要です。
 
 ```bash
 cd batch
@@ -109,7 +113,7 @@ npm run match
 Edge FunctionのベースURL:
 
 ```text
-https://YOUR_PROJECT.supabase.co/functions/v1/api
+https://nqdyyawhlobacwkbuqre.supabase.co/functions/v1/api
 ```
 
 実装済みルート:

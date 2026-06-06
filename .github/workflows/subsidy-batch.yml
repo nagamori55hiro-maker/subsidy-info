@@ -16,10 +16,11 @@ jobs:
       SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
       BATCH_SECRET: ${{ secrets.BATCH_SECRET }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
-          node-version: "20"
+          node-version: "24"
+          package-manager-cache: false
       - name: Detect new subsidies
         run: node src/crawl-subsidies.mjs
       - name: Create matching notifications

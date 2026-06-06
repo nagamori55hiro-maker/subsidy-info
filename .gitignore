@@ -5,6 +5,7 @@ xcuserdata/
 .env
 node_modules/
 .supabase/
+supabase/.temp/
 web/dist/
 
 # Local Netlify folder

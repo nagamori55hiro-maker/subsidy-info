@@ -49,6 +49,12 @@ test("web app is installable as a standalone PWA", () => {
   assert.match(app, /serviceWorker\.register/);
 });
 
+test("remote mode clears demo login credentials", () => {
+  assert.match(app, /if \(!demoMode\)/);
+  assert.match(app, /#auth-email"\)\.value = ""/);
+  assert.match(app, /#auth-password"\)\.value = ""/);
+});
+
 test("web condition parser removes blanks and duplicates", () => {
   assert.deepEqual(parseKeywords("販路開拓、 IT導入,販路開拓、"), ["販路開拓", "IT導入"]);
 });
