@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#17152b">
+  <title>補助金情報 | 管理画面UIモック</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin-demo.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <a class="admin-brand" href="admin-demo.html">
+        <span class="admin-brand-mark">￥</span>
+        <span><strong>補助金情報</strong><small>運営コンソール</small></span>
+      </a>
+
+      <div class="environment-badge">
+        <span></span>
+        UIモック・データ更新なし
+      </div>
+
+      <nav id="admin-nav" class="admin-nav" aria-label="管理メニュー"></nav>
+
+      <div class="sidebar-system">
+        <div class="system-label"><span class="health-dot"></span>システム正常</div>
+        <small>最終確認 2分前</small>
+      </div>
+
+      <div class="admin-account">
+        <span class="admin-avatar">管</span>
+        <span><strong>運営管理者</strong><small>admin@hojokin.jp</small></span>
+        <button type="button" aria-label="アカウントメニュー">•••</button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-header">
+        <div class="mobile-admin-brand">
+          <span class="admin-brand-mark">￥</span>
+          <strong>運営コンソール</strong>
+        </div>
+        <label class="global-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+          <input placeholder="補助金名、ユーザー、情報源を検索">
+          <kbd>⌘ K</kbd>
+        </label>
+        <div class="header-tools">
+          <a class="customer-link" href="index.html">顧客画面を見る ↗</a>
+          <button class="alert-button" type="button" aria-label="運営通知">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path></svg>
+            <span>3</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="admin-workspace">
+        <div id="admin-page"></div>
+      </section>
+    </main>
+  </div>
+
+  <aside id="review-drawer" class="review-drawer" aria-hidden="true">
+    <div class="drawer-top">
+      <div>
+        <span class="eyebrow">SUBSIDY REVIEW</span>
+        <h2 id="drawer-title"></h2>
+      </div>
+      <button id="drawer-close" class="drawer-close" type="button" aria-label="閉じる">×</button>
+    </div>
+    <div id="drawer-content"></div>
+  </aside>
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+
+  <div id="admin-toast" class="admin-toast" role="status"></div>
+  <script type="module" src="admin-demo.mjs"></script>
+</body>
+</html>

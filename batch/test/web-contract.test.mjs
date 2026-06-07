@@ -10,6 +10,8 @@ import {
 
 const html = await readFile(new URL("../../web/index.html", import.meta.url), "utf8");
 const app = await readFile(new URL("../../web/app.mjs", import.meta.url), "utf8");
+const adminHtml = await readFile(new URL("../../web/admin-demo.html", import.meta.url), "utf8");
+const adminApp = await readFile(new URL("../../web/admin-demo.mjs", import.meta.url), "utf8");
 const manifest = JSON.parse(
   await readFile(new URL("../../web/manifest.webmanifest", import.meta.url), "utf8"),
 );
@@ -53,6 +55,15 @@ test("remote mode clears demo login credentials", () => {
   assert.match(app, /if \(!demoMode\)/);
   assert.match(app, /#auth-email"\)\.value = ""/);
   assert.match(app, /#auth-password"\)\.value = ""/);
+});
+
+test("admin UI mock exposes operational review areas", () => {
+  for (const area of ["補助金管理", "情報源・クロール", "ユーザー", "通知配信", "システム設定"]) {
+    assert.ok(adminApp.includes(area), `missing admin area: ${area}`);
+  }
+  assert.match(adminHtml, /id="review-drawer"/);
+  assert.match(adminApp, /data-review-action="publish"/);
+  assert.match(adminApp, /UIモック/);
 });
 
 test("web condition parser removes blanks and duplicates", () => {

@@ -16,6 +16,8 @@
 
 正式Web版: https://subsidy-info.netlify.app
 
+管理画面UIモック: https://subsidy-info.netlify.app/admin-demo
+
 ### Windows
 
 ローカル確認用Webアプリは `web` フォルダにあります。
